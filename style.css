@@ -2093,3 +2093,239 @@ a {
     }
 
 }
+
+/* =========================================
+   VYBE DISCOVER PAGE
+========================================= */
+
+.discover-page {
+    min-height: 75vh;
+}
+
+.discover-hero {
+    padding: 95px 9% 70px;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center,
+        rgba(38, 184, 99, 0.16), transparent 65%);
+}
+
+.discover-hero h1 {
+    font-size: clamp(55px, 9vw, 95px);
+    font-weight: 950;
+    letter-spacing: -5px;
+    margin: 12px 0;
+}
+
+.discover-hero h1 span {
+    color: var(--vybe-green);
+}
+
+.discover-hero > p {
+    color: var(--vybe-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.discover-search {
+    max-width: 580px;
+    margin: 35px auto 0;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 17px 20px;
+    background: #102117;
+    border: 1px solid var(--vybe-border);
+    border-radius: 9px;
+    transition: 0.25s;
+}
+
+.discover-search:focus-within {
+    border-color: var(--vybe-green);
+    box-shadow: 0 0 25px rgba(53,229,139,0.1);
+}
+
+.discover-search > span {
+    color: var(--vybe-green);
+    font-size: 25px;
+}
+
+.discover-search input {
+    width: 100%;
+    color: white;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 13px;
+}
+
+.discover-search input::placeholder {
+    color: #7f9185;
+}
+
+.discover-content {
+    padding: 35px 9% 90px;
+}
+
+.discover-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.discover-heading h2 {
+    font-size: 36px;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+.result-count {
+    color: var(--vybe-green);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.discover-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 28px 0;
+}
+
+.filter-button {
+    padding: 11px 16px;
+    border-radius: 5px;
+    border: 1px solid var(--vybe-border);
+    background: #0d1b14;
+    color: #a9b9ae;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 0.7px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background: var(--vybe-green);
+    color: #06110b;
+    border-color: var(--vybe-green);
+}
+
+.discover-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.discover-card {
+    overflow: hidden;
+    border: 1px solid var(--vybe-border);
+    border-radius: 10px;
+    background: #0d1b14;
+    transition: 0.25s;
+}
+
+.discover-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(53,229,139,0.5);
+}
+
+.discover-artwork {
+    height: 180px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(140deg, #246c43, #0b1c11);
+}
+
+.discover-artwork span {
+    font-size: 75px;
+    font-weight: 950;
+    color: rgba(255,255,255,0.85);
+    text-shadow: 0 0 35px rgba(53,229,139,0.4);
+}
+
+.artwork-global {
+    background: linear-gradient(140deg, #34476c, #121b30);
+}
+
+.artwork-turkish {
+    background: linear-gradient(140deg, #5a3d69, #1c1427);
+}
+
+.discover-details {
+    padding: 18px;
+}
+
+.discover-details h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.discover-details > p {
+    color: var(--vybe-muted);
+    font-size: 12px;
+    margin: 8px 0 15px;
+}
+
+.discover-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 12px;
+    border-top: 1px solid var(--vybe-border);
+    color: #7d9283;
+    font-size: 10px;
+}
+
+.discover-empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--vybe-muted);
+}
+
+.discover-empty > span {
+    color: var(--vybe-green);
+    font-size: 45px;
+}
+
+.discover-empty h3 {
+    color: white;
+}
+
+@media (max-width: 800px) {
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .discover-hero {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .discover-content {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+}
+
+@media (max-width: 520px) {
+    .discover-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .discover-heading {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .discover-hero h1 {
+        font-size: 58px;
+    }
+
+    .discover-artwork {
+        height: 210px;
+    }
+}
