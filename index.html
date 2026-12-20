@@ -12,8 +12,6 @@
 
     <link rel="stylesheet" href="style.css">
 
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FRCKW2CFSY"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -21,7 +19,6 @@
   gtag('config', 'G-FRCKW2CFSY');
 </script>
 
-</head>
 </head>
 
 <body>
@@ -39,7 +36,8 @@
             <a href="artists.html" data-tr="Sanatçılar" data-en="Artists">Sanatçılar</a>
             <a href="battles.html" data-tr="Şarkı Kapışmaları" data-en="Song Battles">Şarkı Kapışmaları</a>
             <a href="moodify.html">Moodify</a>
-        </nav>
+        <a href="profile.html" data-vybe-profile-link>VYBE ID</a><a href="favorites.html" data-vybe-favorites-link>Favorites</a>
+        <a href="account.html">Account</a></nav>
 
         <button class="language-button" id="languageButton">EN</button>
 
@@ -470,6 +468,46 @@
         </section>
 
 
+
+        <!-- DAILY VYBE EXPERIENCE -->
+        <section class="home-section daily-vybe-section" id="dailyVybe">
+            <div class="home-section-heading">
+                <div>
+                    <span class="section-kicker">A NEW REASON TO COME BACK</span>
+                    <h2 data-tr="Bugünün VYBE'ı." data-en="Today's VYBE.">Bugünün VYBE'ı.</h2>
+                    <p data-tr="Her gün değişen şarkılar, kapışmalar ve yeni keşifler." data-en="Fresh daily picks, head-to-head battles and new discoveries.">Her gün değişen şarkılar, kapışmalar ve yeni keşifler.</p>
+                </div>
+                <span class="daily-date" id="dailyDate"></span>
+            </div>
+            <div class="daily-vybe-grid">
+                <article class="daily-feature-card" id="dailySongCard">
+                    <div class="daily-card-art" id="dailySongArt"><span>♫</span></div>
+                    <div class="daily-card-copy">
+                        <span class="daily-card-kicker">TODAY'S TRACK</span>
+                        <h3 id="dailySongTitle">Günün Şarkısı</h3>
+                        <p id="dailySongArtist">VYBE seçimi</p>
+                        <a id="dailySongLink" href="discover.html" class="primary-button" data-tr="Şarkıyı keşfet →" data-en="Discover track →">Şarkıyı keşfet →</a>
+                    </div>
+                </article>
+                <article class="daily-duel-card" id="dailyDuelCard">
+                    <span class="daily-card-kicker">DAILY SONG DUEL</span>
+                    <h3 data-tr="Bugün sen karar ver." data-en="You decide today.">Bugün sen karar ver.</h3>
+                    <div class="daily-duel-pair">
+                        <div class="daily-duel-track"><div class="daily-duel-art" id="duelArtA">A</div><strong id="duelTitleA">Track A</strong><small id="duelArtistA">Artist</small></div>
+                        <span class="daily-vs">VS</span>
+                        <div class="daily-duel-track"><div class="daily-duel-art" id="duelArtB">B</div><strong id="duelTitleB">Track B</strong><small id="duelArtistB">Artist</small></div>
+                    </div>
+                    <a href="battles.html" class="secondary-button" data-tr="Kapışmaya katıl →" data-en="Join the battle →">Kapışmaya katıl →</a>
+                    <small class="daily-note" data-tr="Günlük eşleşme her gün yenilenir." data-en="The daily matchup changes every day.">Günlük eşleşme her gün yenilenir.</small>
+                </article>
+            </div>
+            <div class="home-section-heading weekly-discovery-heading">
+                <div><span class="section-kicker">FIND SOMETHING NEW</span><h2 data-tr="Haftanın keşifleri." data-en="Weekly discoveries.">Haftanın keşifleri.</h2></div>
+                <a href="discover.html" class="text-link" data-tr="Daha fazlası →" data-en="Discover more →">Daha fazlası →</a>
+            </div>
+            <div class="weekly-discovery-grid" id="weeklyDiscoveryGrid"></div>
+        </section>
+
         <!-- FINAL CTA -->
         <section class="final-cta">
 
@@ -493,6 +531,11 @@
                 VYBE dünyasına gir →
             </a>
 
+        </section>
+
+            <section class="vybe-home-extras">
+          <div class="weekly-spotlight" id="weeklySpotlight"><span class="section-kicker">COMMUNITY SPOTLIGHT</span><h2>WEEKLY <span>STAR.</span></h2><p id="weeklyStarText">Explore VYBE and cast a demo vote to create your personal spotlight.</p><a href="charts.html">EXPLORE CHARTS →</a></div>
+          <a class="home-id-card" href="profile.html"><span>YOUR MUSIC IDENTITY</span><strong>VYBE ID<span>.</span></strong><p>Track your time, earn XP and unlock new listener levels.</p><b>OPEN YOUR PROFILE →</b></a>
         </section>
 
     </main>
@@ -528,5 +571,10 @@
 
     <script src="script.js"></script>
 
+<script src="music-data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="cloud.js"></script><script src="vybe-core.js"></script>
+<script src="artwork.js"></script>
+<script src="vybe-images.js"></script>
+<script src="home-extras.js"></script>
 </body>
 </html>

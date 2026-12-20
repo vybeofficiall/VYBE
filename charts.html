@@ -2,88 +2,89 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VYBE Charts — Music Rankings</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore music selections on VYBE Charts.">
+  <title>VYBE Charts</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-    <header class="navbar">
-        <a href="index.html" class="logo">VYBE<span>.</span></a>
+<body class="vybe-charts-page">
 
-        <nav>
-            <a href="index.html">Ana Sayfa</a>
-            <a href="charts.html">Listeler</a>
-            <a href="index.html#battles">Şarkı Kapışmaları</a>
-            <a href="index.html#moodify">Moodify</a>
+  <header class="charts-header">
+    <a href="index.html" class="charts-logo">VYBE<span>.</span></a>
+
+    <nav class="charts-nav">
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="charts.html" class="active">Charts</a>
+      <a href="artists.html">Artists</a>
+      <a href="battles.html">Battles</a>
+      <a href="moodify.html">Moodify</a>
+    <a href="profile.html" data-vybe-profile-link>VYBE ID</a><a href="favorites.html" data-vybe-favorites-link>Favorites</a>
         </nav>
+  </header>
 
-        <a href="index.html" class="back-home">VYBE'ye dön</a>
-    </header>
+  <main class="charts-main">
 
-    <main class="charts-page">
+    <section class="charts-hero">
+      <span class="charts-eyebrow">THE SOUND OF VYBE</span>
+      <h1>VYBE <span>CHARTS.</span></h1>
+      <p>Explore the music shaping the VYBE universe.</p>
 
-        <div class="charts-intro">
-            <p class="small-title">DISCOVER THE MUSIC</p>
-            <h1>VYBE <span>CHARTS.</span></h1>
-            <p>
-                Müziğin nabzını tut. Favorilerini keşfet.
-                Listelerin geleceğini toplulukla birlikte şekillendir.
-            </p>
+      <div class="charts-preview-notice">
+        <span>PREVIEW MODE</span>
+        <p>
+          This is a music library preview, not a ranking based on real community votes.
+          Votes shown here are local demo votes saved only in this browser, not public community results.
+        </p>
+      </div>
+    </section>
+
+    <section class="charts-content">
+
+      <div class="charts-heading">
+        <div>
+          <span class="charts-eyebrow">EXPLORE THE COLLECTION</span>
+          <h2>Music Charts</h2>
         </div>
+        <span id="chartsCount">0 tracks</span>
+      </div>
 
-        <section class="chart-feature">
-            <div>
-                <span class="chart-label">01 / COMMUNITY CHART</span>
-                <h2>VYBE TOP 100</h2>
-                <p>
-                    VYBE topluluğunun oylarıyla şekillenecek
-                    en popüler 100 şarkı.
-                </p>
-                <span class="chart-status">LISTE HAZIRLANIYOR</span>
-            </div>
-            <div class="chart-big-number">100</div>
-        </section>
+      <div class="charts-tabs">
+        <button class="chart-tab active" data-chart="all">VYBE TOP 100</button>
+        <button class="chart-tab" data-chart="global">GLOBAL</button>
+        <button class="chart-tab" data-chart="rap">TURKISH RAP</button>
+        <button class="chart-tab" data-chart="turkish">TURKISH MUSIC</button>
+      </div>
 
-        <section class="chart-feature">
-            <div>
-                <span class="chart-label">02 / GLOBAL MUSIC</span>
-                <h2>GLOBAL TOP 50</h2>
-                <p>
-                    Dünyanın farklı yerlerinden keşfedilecek
-                    popüler müzikler.
-                </p>
-                <span class="chart-status">LISTE HAZIRLANIYOR</span>
-            </div>
-            <div class="chart-big-number">50</div>
-        </section>
+      <div class="charts-list" id="chartsList"></div>
 
-        <section class="chart-feature">
-            <div>
-                <span class="chart-label">03 / TURKISH RAP</span>
-                <h2>TURKISH RAP TOP 50</h2>
-                <p>
-                    Türkçe rap dünyasından sanatçılar ve
-                    şarkılar için özel liste.
-                </p>
-                <span class="chart-status">LISTE HAZIRLANIYOR</span>
-            </div>
-            <div class="chart-big-number">50</div>
-        </section>
+      <div class="charts-empty" id="chartsEmpty" hidden>
+        <h3>No tracks found</h3>
+        <p>There are no tracks in this category yet.</p>
+      </div>
 
-        <div class="charts-note">
-            <span class="live-dot"></span>
-            VYBE listeleri ve oy sistemi geliştirme aşamasındadır.
-        </div>
+    </section>
 
-    </main>
+    <section class="charts-bottom">
+      <span class="charts-eyebrow">YOUR MUSIC. YOUR VOICE.</span>
+      <h2>The next hit starts with a vote.</h2>
+      <p>Discover music and explore the VYBE library.</p>
+      <a href="discover.html">DISCOVER MUSIC →</a>
+    </section>
 
-    <footer>
-        <a href="index.html" class="logo">VYBE<span>.</span></a>
-        <p>YOUR MUSIC. YOUR VOICE.</p>
-        <small>© 2026 VYBE. All rights reserved.</small>
-    </footer>
+  </main>
 
+  <footer class="charts-footer">
+    <a href="index.html">VYBE.</a>
+    <p>YOUR MUSIC. YOUR VOICE.</p>
+  </footer>
+
+  <script src="music-data.js"></script>
+<script src="artwork.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="cloud.js"></script>
+  <script src="vybe-core.js"></script>
+  <script src="audio-preview.js"></script>
+<script src="charts.js"></script>
 </body>
 </html>
